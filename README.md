@@ -1,12 +1,14 @@
-# Hi there I'm Melih 👋
-- 🌱 I’m a software engineer.
-- 🔭 Currently coding **Javascript, Express, C#** and practicing **HackerRank**.
+# Hi there I'm Melih 
+<!-- - 🌱 I’m a software engineer. -->
+<!-- - 🔭 Currently coding **Javascript, Express, C#** and practicing **HackerRank**. -->
 <!-- ⚡ Interested in blockchain. -->
 <!-- 📫 Learning now **Typescript, Nextjs** and **Redux**. -->
 
+
+<!--
 ## Tech Stack
 [![My Skills](https://skillicons.dev/icons?i=git,java,cs,solidity,js,html,css,sass,tailwind,bootstrap)](https://skillicons.dev)
-
+-->
 
 
 <!--

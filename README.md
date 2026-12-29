@@ -1,9 +1,10 @@
-# Hi there I'm Melih 
+#I'm Melih 
 <!-- - 🌱 I’m a software engineer. -->
 <!-- - 🔭 Currently coding **Javascript, Express, C#** and practicing **HackerRank**. -->
 <!-- ⚡ Interested in blockchain. -->
 <!-- 📫 Learning now **Typescript, Nextjs** and **Redux**. -->
 
+<!-- # Hi there I'm Melih -->
 
 <!--
 ## Tech Stack
